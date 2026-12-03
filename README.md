@@ -5,10 +5,10 @@
 ## Example
 
 ```javascript
-const mayhew = require('mayhew');
+import { mayhew } from 'mayhew';
 
 mayhew(100, 10);
-// => 130
+// => 130.93427342753154
 ```
 
 ## Installation
@@ -20,10 +20,10 @@ $ npm install mayhew
 ## API
 
 ```javascript
-const mayhew = require('mayhew');
+import { mayhew } from 'mayhew';
 ```
 
-### `mayhew(weight, reps)`
+### `mayhew(weight: number, reps: number)`
 
 Given _Number_ `weight` and _Number_ `reps`, returns Mayhew's one-repetition
 maximum as a _Number_.
